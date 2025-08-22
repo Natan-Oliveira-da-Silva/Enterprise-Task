@@ -1,6 +1,21 @@
 # Enterprise-Task
 Sistema para acompanhamento de tarefas de funcionários para empresas.
 
+---
+
+## Vídeo do Projeto
+
+Para explicar e demonstrar o funcionamento do Enterprise Task, nosso grupo fez um vídeo. Assista ao vídeo clicando na imagem abaixo.
+<p align="center">
+  <a href="https://youtu.be/CCwpyskN3F4" target="_blank">
+  <img src="https://img.youtube.com/vi/CCwpyskN3F4/maxresdefault.jpg" width="500"/>
+</a>
+</p>
+
+
+
+---
+
 ## Integrantes
 Segue a lista dos integrantes da equipe:
 - Elvis Oliveira dos Reis - RA: 1272318921
